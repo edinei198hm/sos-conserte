@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOS Conserte Campinas | Assistência Técnica de Eletrodomésticos</title>
+<meta name="description" content="Assistência técnica e conserto de eletrodomésticos, ferramentas e equipamentos pequenos em Campinas. Peças com qualidade e garantia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#040d33;--bg2:#0a1d63;--card:#0b2074;--y:#ffc61a;--g:#1fae3f;--t:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,Helvetica,sans-serif;color:var(--t);line-height:1.5;background:radial-gradient(900px 500px at 15% 0,#12308f55,transparent),var(--bg)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:14px 26px;font-size:1.05rem;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-y{background:linear-gradient(#ffd23d,#ffb800);color:#06124a;box-shadow:0 6px 18px #ffc61a44}
+.btn-g{background:linear-gradient(#2fc851,#178a32);color:#fff;border:2px solid #7df09a;border-radius:14px}
+.btn-g img{width:28px;height:28px;border-radius:50%}
+
+header{background:#050f3dcc;border-bottom:1px solid #1d3a9a;position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+.top{display:flex;align-items:center;gap:22px;padding:10px 20px;max-width:1120px;margin:auto}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:72px;height:72px;border-radius:50%}
+.brand b{display:block;font-size:1.5rem;line-height:1;font-weight:800}
+.brand .pill{display:inline-block;background:var(--y);color:#06124a;font-weight:800;font-size:.8rem;padding:2px 22px;border-radius:20px;margin:4px 0 2px;letter-spacing:.1em}
+.brand small{display:block;font-size:.65rem;letter-spacing:.06em}
+nav{margin-left:auto;display:flex;gap:22px;font-size:.9rem;font-weight:600}
+nav a{padding:6px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a.on{border-color:var(--y);color:var(--y)}
+.top .btn{padding:9px 16px;font-size:.9rem}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10px;padding:46px 0 0}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.08;font-weight:800}
+.hero h1 em{color:var(--y);font-style:italic}
+.hero p{font-size:1.15rem;margin:18px 0 26px;max-width:430px;font-weight:500}
+.hero .pic{-webkit-mask-image:linear-gradient(to right,transparent,#000 28%);mask-image:linear-gradient(to right,transparent,#000 28%);margin-right:-20px}
+.hero .pic img{width:100%;height:100%;max-height:440px;object-fit:cover;object-position:left center}
+
+.bar{background:#071a66;border-top:1px solid #1d3a9a;border-bottom:1px solid #1d3a9a}
+.bar .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.bar div{display:flex;align-items:center;gap:12px;padding:18px 10px;font-weight:700;font-size:.95rem;line-height:1.2}
+.bar div+div{border-left:1px solid #2a4bb0}
+.bar img{width:42px;height:42px;object-fit:contain;flex:none}
+
+section{padding:44px 0 0}
+.kick{color:var(--y);font-weight:800;font-size:1.05rem}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;font-weight:800}
+.titulo{display:flex;align-items:center;gap:24px;margin-bottom:22px}
+.titulo:after{content:"";flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--y),transparent)}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.mini{background:linear-gradient(#0c2478,#071a5e);border:1.5px solid var(--y);border-radius:14px;padding:16px 8px;text-align:center;font-weight:700;font-size:.88rem;line-height:1.25}
+.mini img{height:50px;margin:0 auto 8px;object-fit:contain}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.big{display:flex;align-items:center;gap:14px;border:2px solid var(--y);border-radius:18px;background:linear-gradient(120deg,#0a2a8f,#061a5c);overflow:hidden;box-shadow:0 0 24px #1d4fe055}
+.big img{width:48%;align-self:stretch;object-fit:cover}
+.big h3{font-size:1.5rem;line-height:1.1;font-weight:800}
+.big h3 em{color:var(--y);display:block}
+.big p{font-size:.95rem;margin-top:8px;padding-right:10px}
+.big div{padding:14px 0}
+.nota{margin-top:16px;font-size:.88rem;color:#c6d3ff;text-align:center}
+
+.prod{display:grid;grid-template-columns:.9fr 2fr;gap:24px;align-items:center}
+.prod h2{margin:6px 0 10px}
+.prod p{font-size:.95rem;margin-bottom:18px}
+.btn-line{border:2px solid var(--y);color:var(--y);padding:9px 18px;font-size:.9rem;border-radius:10px}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fotos figure{position:relative;border:2px solid var(--y);border-radius:14px;overflow:hidden;background:#fff}
+.fotos img{width:100%;height:auto;aspect-ratio:248/162;object-fit:cover}
+.fotos figcaption{position:absolute;bottom:0;left:0;right:0;background:#050f3de6;text-align:center;font-weight:800;padding:6px}
+
+.porque{display:grid;grid-template-columns:.9fr 3fr;gap:20px;align-items:center;border-top:1px solid #1d3a9a;border-bottom:1px solid #1d3a9a;padding:20px 0}
+.porque h2{font-size:1.6rem}
+.porque h2 em{color:var(--y);display:block}
+.pq{display:grid;grid-template-columns:repeat(4,1fr)}
+.pq div{text-align:center;font-size:.85rem;font-weight:600;line-height:1.25;padding:4px 8px}
+.pq div+div{border-left:1px solid #2a4bb0}
+.pq img{height:38px;margin:0 auto 6px}
+
+.cta{display:grid;grid-template-columns:1fr 1.3fr auto;gap:20px;align-items:center;border:1.5px solid #2a4bb0;border-radius:20px;background:#061a5c;overflow:hidden;margin-top:20px}
+.cta>img{width:100%;height:100%;object-fit:cover}
+.cta h2{font-style:italic;font-size:clamp(1.4rem,2.8vw,2rem)}
+.cta h2 em{color:var(--y)}
+.cta p{font-weight:600;margin-top:6px}
+.cta .btn{margin-right:24px}
+
+footer{margin-top:20px;background:#030a29;border-top:1px solid #1d3a9a;padding:22px 0}
+footer .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:center}
+footer .brand img{width:62px;height:62px}
+footer h4{color:var(--y);font-size:1.05rem}
+footer p{font-size:.92rem}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;box-shadow:0 6px 18px #0008}
+.fab img{width:100%;height:100%;border-radius:50%}
+
+@media(max-width:900px){
+ nav{display:none}.top .btn{margin-left:auto}
+ .hero,.prod,.porque,.cta,footer .wrap{grid-template-columns:1fr}
+ .hero .pic{margin:0;-webkit-mask-image:linear-gradient(to top,transparent,#000 22%);mask-image:linear-gradient(to top,transparent,#000 22%)}
+ .bar .wrap{grid-template-columns:1fr 1fr}.bar div:nth-child(3){border-left:0}
+ .grid6{grid-template-columns:repeat(3,1fr)}
+ .duo{grid-template-columns:1fr}
+ .pq{grid-template-columns:1fr 1fr;gap:14px 0}.pq div:nth-child(3){border-left:0}
+ .cta .btn{margin:0 20px 20px}.cta>img{height:auto}
+}
+@media(max-width:560px){
+ .brand small{display:none}.brand img{width:54px;height:54px}.brand b{font-size:1.15rem}
+ .top .btn{font-size:0;gap:0;padding:6px}.top .btn img{width:34px;height:34px}
+ .fotos{grid-template-columns:1fr}.grid6{grid-template-columns:repeat(2,1fr)}
+ .big{flex-direction:column;text-align:center}.big img{width:100%;height:auto;object-fit:contain}.big p{padding:0 14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio" aria-label="SOS Conserte Campinas">
+   <img src="logo.png" alt="Logo SOS Conserte Assistência Técnica">
+   <span><b>SOS<br>CONSERTE</b><span class="pill">CAMPINAS</span><small>ASSISTÊNCIA TÉCNICA</small></span>
+  </a>
+  <nav>
+   <a class="on" href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#produtos">Produtos</a><a href="#sobre">Quem Somos</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn-g" href="https://wa.me/5519996465544?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener"><img src="wa.png" alt="">Fale no WhatsApp</a>
+ </div>
+</header>
+
+<main id="inicio">
+ <div class="wrap hero">
+  <div>
+   <h1>Assistência Técnica e Conserto de <em>Eletrodomésticos</em></h1>
+   <p>Manutenção, conserto e venda de peças com qualidade, segurança e garantia.</p>
+   <a class="btn btn-y" href="https://wa.me/5519996465544?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Solicite um Orçamento &rsaquo;</a>
+  </div>
+  <div class="pic"><img src="hero.png" alt="Técnico da SOS Conserte consertando um micro-ondas"></div>
+ </div>
+
+ <div class="bar">
+  <div class="wrap">
+   <div><img src="b-garantia.png" alt="">Serviço<br>com Garantia</div>
+   <div><img src="b-pecas.png" alt="">Peças de<br>Qualidade</div>
+   <div><img src="b-atendimento.png" alt="">Atendimento<br>Especializado</div>
+   <div><img src="b-local.png" alt="">Aqui em<br>Campinas</div>
+  </div>
+ </div>
+
+ <section id="servicos">
+  <div class="wrap">
+   <div class="titulo"><div><span class="kick">Nossos Serviços</span><h2>Conserto e Manutenção<br>de Eletrodomésticos</h2></div></div>
+   <div class="grid6">
+    <div class="mini"><img src="ic-micro.png" alt="">Conserto de<br>Micro-ondas</div>
+    <div class="mini"><img src="ic-airfryer.png" alt="">Conserto de<br>Air Fryer</div>
+    <div class="mini"><img src="ic-liquid.png" alt="">Conserto de<br>Liquidificador</div>
+    <div class="mini"><img src="ic-vent.png" alt="">Conserto de<br>Ventilador</div>
+    <div class="mini"><img src="ic-panela.png" alt="">Conserto de<br>Panela Elétrica</div>
+    <div class="mini"><img src="ic-cafe.png" alt="">Conserto de<br>Cafeteira</div>
+   </div>
+   <div class="duo">
+    <div class="big"><img src="ferramentas.png" alt="Furadeira e lixadeira"><div><h3>Conserto de <em>Ferramentas</em></h3><p>Lixadeira, furadeira e outros equipamentos.</p></div></div>
+    <div class="big"><img src="pequenos.png" alt="Secador, chapinha e barbeador"><div><h3>Conserto de <em>Equipamentos Pequenos</em></h3><p>Secador de cabelo, chapinha, aspirador de pó e outros.</p></div></div>
+   </div>
+   <p class="nota">Não consertamos geladeira, máquina de lavar, televisão e notebook.</p>
+  </div>
+ </section>
+
+ <section id="produtos">
+  <div class="wrap prod">
+   <div>
+    <span class="kick">Produtos e Peças</span>
+    <h2>Qualidade e variedade para o seu dia a dia.</h2>
+    <p>Utilidades domésticas, materiais elétricos, peças e acessórios. Também fazemos instalação de aparelhos elétricos.</p>
+    <a class="btn btn-line" href="https://wa.me/5519996465544?text=Ol%C3%A1!%20Quero%20conhecer%20os%20produtos." target="_blank" rel="noopener">Conheça nossos Produtos &rsaquo;</a>
+   </div>
+   <div class="fotos">
+    <figure><img src="ventilador.png" alt="Ventilador"><figcaption>Ventiladores</figcaption></figure>
+    <figure><img src="airfryer.png" alt="Air Fryer"><figcaption>Air Fryer</figcaption></figure>
+    <figure><img src="microondas.png" alt="Micro-ondas"><figcaption>Micro-ondas</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="sobre">
+  <div class="wrap">
+   <div class="porque">
+    <h2>Por que escolher a <em>SOS Conserte?</em></h2>
+    <div class="pq">
+     <div><img src="p-experiencia.png" alt="">Experiência<br>e Confiança</div>
+     <div><img src="p-garantia.png" alt="">Serviço<br>com Garantia</div>
+     <div><img src="p-agilidade.png" alt="">Agilidade<br>no Atendimento</div>
+     <div><img src="p-atendimento.png" alt="">Atendimento<br>Personalizado</div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contato" style="padding-top:0">
+  <div class="wrap">
+   <div class="cta">
+    <img src="banner.png" alt="Air fryer, liquidificador, micro-ondas e ventilador">
+    <div><h2>Precisa de conserto <em>ou de uma peça?</em></h2><p>Fale agora com a nossa equipe!</p></div>
+    <a class="btn btn-g" href="https://wa.me/5519996465544?text=Ol%C3%A1!%20Preciso%20de%20um%20conserto%20ou%20pe%C3%A7a." target="_blank" rel="noopener"><img src="wa.png" alt="">Chamar no WhatsApp &rsaquo;</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="brand"><img src="logo.png" alt=""><span><b>SOS<br>CONSERTE</b><span class="pill">CAMPINAS</span><small>ASSISTÊNCIA TÉCNICA</small></span></div>
+  <div><h4>Nosso Endereço</h4><p>Rua Júlio Bocaletti, 42<br>Parque Valença I - Campinas/SP</p></div>
+  <div><h4>Horário de Atendimento</h4><p>Seg. a Sex.: 9h às 18h<br>Sáb.: 9h às 12h · Domingo: fechado</p><p>WhatsApp: (19) 99646-5544</p></div>
+ </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5519996465544" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><img src="wa.png" alt=""></a>
+</body>
+</html>
